@@ -4,11 +4,11 @@ An interactive Power BI dashboard that tracks sales performance against targets 
 
 ## Dashboard Preview
 
-![Dashboard 1](Images/dashboard-1.png)
+![Dashboard 1](Images/Dashboard-1.png)
 
-![Dashboard 2](Images/dashboard-2.png)
+![Dashboard 2](Images/Dashboard-2.png)
 
-![Dashboard 3](Images/dashboard-3.png)
+![Dashboard 3](Images/Dashboard-3.png)
 
 ## Business Questions
 - Are we hitting our sales target?
